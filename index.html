@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Para Mi Novia Hermosa</title>
+    <style>
+        :root {
+            --pink-primary: #ff4d6d;
+            --pink-light: #fff0f3;
+            --pink-dark: #c9184a;
+            --anime-cyan: #e0f7fa;
+        }
+
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, var(--pink-light) 0%, #e0f2f1 100%);
+            color: #333;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            overflow-x: hidden;
+        }
+
+        header {
+            text-align: center;
+            padding: 60px 20px;
+            background: linear-gradient(135deg, #ff758c 0%, #ff7eb3 100%);
+            color: white;
+            width: 100%;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+            position: relative;
+        }
+
+        h1 {
+            margin: 0;
+            font-size: 2.5rem;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.2);
+        }
+
+        .container {
+            max-width: 800px;
+            width: 90%;
+            margin: 30px auto;
+        }
+
+        /* Tarjetas con estilo de viñeta anime suave */
+        .card {
+            background: white;
+            padding: 30px;
+            border-radius: 20px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.05);
+            margin-bottom: 30px;
+            text-align: center;
+            border: 3px solid #333; /* Borde tipo manga */
+            position: relative;
+        }
+
+        .carta-amor {
+            font-size: 1.15rem;
+            line-height: 1.8;
+            color: #444;
+            font-style: italic;
+            text-align: left;
+            white-space: pre-line;
+            padding: 10px;
+        }
+
+        /* Contenedor del video MP4 */
+        .video-contenedor {
+            margin-top: 20px;
+            width: 100%;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+            background-color: #000;
+            border: 2px solid #333;
+        }
+
+        video {
+            width: 100%;
+            display: block;
+        }
+
+        /* Galería con marcos de fotos estéticos */
+        .galeria {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 20px;
+            margin-top: 20px;
+        }
+
+        .galeria img {
+            width: 100%;
+            height: 250px;
+            object-fit: cover;
+            border-radius: 10px;
+            border: 3px solid #333;
+            box-shadow: 5px 5px 0px #333; /* Sombra estilo cómic */
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+
+        .galeria img:hover {
+            transform: translate(-4px, -4px);
+            box-shadow: 9px 9px 0px var(--pink-primary);
+        }
+
+        /* Decoración de la ilustración anime */
+        .ilustracion-anime {
+            max-width: 300px;
+            width: 100%;
+            border-radius: 15px;
+            border: 3px solid #333;
+            box-shadow: 6px 6px 0px #333;
+            margin: 15px auto;
+            display: block;
+        }
+
+        .btn-corazon {
+            background-color: var(--pink-primary);
+            color: white;
+            border: 3px solid #333;
+            padding: 15px 35px;
+            font-size: 1.3rem;
+            font-weight: bold;
+            border-radius: 50px;
+            cursor: pointer;
+            box-shadow: 0 5px 0px #333;
+            transition: all 0.2s;
+            margin-top: 20px;
+        }
+
+        .btn-corazon:hover {
+            background-color: var(--pink-dark);
+            transform: translateY(-2px);
+            box-shadow: 0 7px 0px #333;
+        }
+
+        .btn-corazon:active {
+            transform: translateY(4px);
+            box-shadow: 0 1px 0px #333;
+        }
+
+        /* Corazones coreanos flotantes */
+        .corazon-flotante {
+            position: fixed;
+            bottom: 0;
+            font-size: 32px;
+            pointer-events: none;
+            animation: flotarAnime 3.5s ease-out forwards;
+            z-index: 999;
+            filter: drop-shadow(2px 2px 0px #333);
+        }
+
+        @keyframes flotarAnime {
+            0% {
+                transform: translateY(0) scale(0) rotate(0deg);
+                opacity: 1;
+            }
+            50% {
+                transform: translateY(-50vh) scale(1.3) rotate(15deg);
+            }
+            100% {
+                transform: translateY(-100vh) scale(1) rotate(-15deg);
+                opacity: 0;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Para la mujer de mis sueños ❤️</h1>
+    </header>
+
+    <div class="container">
+        
+        <!-- Sección de la Carta -->
+        <div class="card">
+            <h2>Un mensaje para ti</h2>
+            <p class="carta-amor">A veces me pongo a pensar en todo lo que eres para mí y no encuentro palabras suficientes para describirlo. Amo tu sonrisa porque tiene la capacidad de alegrarme incluso en los días más pesados; amo tu mirada porque me transmite paz, y amo tu carita hermosa porque podría quedarme viéndola por horas sin cansarme jamás. Pero más allá de lo bonito que veo por fuera, lo que más me enamora es la persona que eres.
+
+            Amo tu personalidad, tu forma de hablar, tu actitud tan única, la manera en que haces especiales hasta los momentos más simples. Me encanta cómo puedes hacerme reír sin intentarlo y cómo, sin darte cuenta, te conviertes en mi lugar favorito. Contigo siento tranquilidad, felicidad y esa sensación bonita de saber que encontré a alguien realmente especial.
+
+            Quiero que nunca olvides lo importante que eres para mí. Eres esa persona que llegó a cambiar mis días, a llenar mi corazón de emociones lindas y a hacerme imaginar un montón de momentos juntos. Cada recuerdo contigo se vuelve algo que guardo con muchísimo cariño.
+
+            Y si algún día dudas de cuánto te amo, recuerda esto: te amo por tu sonrisa, por tu forma de ser, por tus ojitos, por tus ocurrencias, por tu ternura, por cómo me haces sentir… te amo simplemente por ser tú.
+
+            Gracias por existir y por hacer mi vida mucho más bonita, mi niña.</p>
+            
+            <!-- REPRODUCTOR MP4 -->
+            <div class="video-contenedor">
+                <video src="nuestro_video.mp4" controls loop></video>
+            </div>
+        </div>
+
+        <!-- Nueva sección de Decoración de Anime -->
+        <div class="card">
+            <h2>Un detalle para ti ✨</h2>
+            <!-- Recuerda guardar la imagen de Bakugo como "bakugo.jpg" en tu carpeta -->
+            <img src="bakugo.jpg" alt="Bakugo Corazón" class="ilustracion-anime">
+            <p style="font-weight: bold; color: var(--pink-dark);">¡Te mando un corazoncito! 🫰</p>
+        </div>
+
+        <!-- Sección de Fotos -->
+        <div class="card">
+            <h2>Te amo ayer, hoy y siempre 💖</h2>
+            <div class="galeria">
+                <img src="AmorMio.jpg" alt="Amor Mio">
+                <img src="MiNiña.jpg" alt="Mi Niña">
+                <img src="VidaMia.jpg" alt="Vida Mia">
+            </div>
+        </div>
+
+        <!-- Sección Interactiva -->
+        <div class="card">
+            <h2>¿Sabías que te amo siempre?</h2>
+            <button class="btn-corazon" onclick="crearCorazon()">¡Haz clic aquí! 🫰</button>
+        </div>
+
+    </div>
+
+    <script>
+        function crearCorazon() {
+            const corazon = document.createElement('div');
+            corazon.classList.add('corazon-flotante');
+            
+            // Alterna de forma aleatoria entre el emoji de corazón coreano y el normal
+            const simbolos = ['🫰', '❤️', '💖✨'];
+            corazon.innerText = simbolos[Math.floor(Math.random() * simbolos.length)];
+            
+            corazon.style.left = Math.random() * 100 + 'vw';
+            corazon.style.animationDuration = Math.random() * 1.5 + 2.5 + 's';
+            
+            document.body.appendChild(corazon);
+            setTimeout(() => {
+                corazon.remove();
+            }, 4000);
+        }
+    </script>
+
+</body>
+</html>
